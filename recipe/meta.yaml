@@ -3,7 +3,7 @@
 
 package:
   name: r-cartography
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 987b9352eb0a24160a4a6080cbfaf17fd89df2f83d4470087486d40e5dd07cda
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
